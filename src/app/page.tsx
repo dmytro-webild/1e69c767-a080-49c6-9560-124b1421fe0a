@@ -64,7 +64,7 @@ export default function LandingPage() {
           handle: "Regular",
           testimonial: "The best fade in Rayagada. Highly recommend!",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-man-white-suit-with-embroidery-sits-windowsill-before-bright-window_8353-8276.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-man-white-suit-with-embroidery-sits-windowsill-before-bright-window_8353-8276.jpg?_wi=1",
           imageAlt: "stylish barber haircut background premium",
         },
         {
@@ -72,7 +72,7 @@ export default function LandingPage() {
           handle: "Client",
           testimonial: "Professional grooming with great attention to detail.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-posing-salon_23-2150462487.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-posing-salon_23-2150462487.jpg?_wi=1",
           imageAlt: "stylish barber haircut background premium",
         },
         {
@@ -80,7 +80,7 @@ export default function LandingPage() {
           handle: "Loyal",
           testimonial: "Friendly atmosphere and skilled hands.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-coffee-shop-table-inside-barista-bar-generated-by-ai_188544-29280.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-coffee-shop-table-inside-barista-bar-generated-by-ai_188544-29280.jpg?_wi=1",
           imageAlt: "stylish barber haircut background premium",
         },
         {
@@ -88,7 +88,7 @@ export default function LandingPage() {
           handle: "New Client",
           testimonial: "Finally found a barber who understands modern styles.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/poodle-posing-makeup-studio_23-2151987173.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/poodle-posing-makeup-studio_23-2151987173.jpg?_wi=1",
           imageAlt: "stylish barber haircut background premium",
         },
         {
@@ -96,7 +96,7 @@ export default function LandingPage() {
           handle: "Regular",
           testimonial: "Quick, clean, and absolutely professional.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-optical-fiber-detail_23-2149182536.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-optical-fiber-detail_23-2149182536.jpg?_wi=1",
           imageAlt: "stylish barber haircut background premium",
         },
       ]}
@@ -110,7 +110,7 @@ export default function LandingPage() {
           href: "tel:07205855722",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/handsome-young-man-white-suit-with-embroidery-sits-windowsill-before-bright-window_8353-8276.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/handsome-young-man-white-suit-with-embroidery-sits-windowsill-before-bright-window_8353-8276.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/portrait-bearded-hipster-male-with-stylish-haircut-sits-chair-hairdresser-s-salon_613910-13412.jpg",
@@ -157,7 +157,7 @@ export default function LandingPage() {
           description: "Relax in our comfortable, stylish space.",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/male-hairdresser-posing-salon_23-2150462487.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/male-hairdresser-posing-salon_23-2150462487.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
@@ -176,7 +176,7 @@ export default function LandingPage() {
           tags: [
             "Premium",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-coffee-shop-table-inside-barista-bar-generated-by-ai_188544-29280.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-coffee-shop-table-inside-barista-bar-generated-by-ai_188544-29280.jpg?_wi=2",
         },
         {
           id: "2",
@@ -186,7 +186,7 @@ export default function LandingPage() {
           tags: [
             "Style",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-optical-fiber-detail_23-2149182536.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-optical-fiber-detail_23-2149182536.jpg?_wi=2",
         },
         {
           id: "3",
@@ -206,7 +206,7 @@ export default function LandingPage() {
           tags: [
             "Kids",
           ],
-          imageSrc: "http://img.b2bpic.net/free-photo/poodle-posing-makeup-studio_23-2151987173.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/poodle-posing-makeup-studio_23-2151987173.jpg?_wi=2",
         },
         {
           id: "5",
