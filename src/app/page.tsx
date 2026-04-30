@@ -51,19 +51,19 @@ export default function LandingPage() {
       testimonials={[
         {
           name: "Arjun R.",          handle: "Regular",          testimonial: "The best fade in Rayagada. Highly recommend!",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-man-white-suit-with-embroidery-sits-windowsill-before-bright-window_8353-8276.jpg",          imageAlt: "stylish barber haircut background premium"},
+          imageSrc: "http://img.b2bpic.net/free-photo/handsome-young-man-white-suit-with-embroidery-sits-windowsill-before-bright-window_8353-8276.jpg?_wi=1",          imageAlt: "stylish barber haircut background premium"},
         {
           name: "Vikram S.",          handle: "Client",          testimonial: "Professional grooming with great attention to detail.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-posing-salon_23-2150462487.jpg",          imageAlt: "stylish barber haircut background premium"},
+          imageSrc: "http://img.b2bpic.net/free-photo/male-hairdresser-posing-salon_23-2150462487.jpg?_wi=1",          imageAlt: "stylish barber haircut background premium"},
         {
           name: "Suresh M.",          handle: "Loyal",          testimonial: "Friendly atmosphere and skilled hands.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-coffee-shop-table-inside-barista-bar-generated-by-ai_188544-29280.jpg",          imageAlt: "stylish barber haircut background premium"},
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-coffee-shop-table-inside-barista-bar-generated-by-ai_188544-29280.jpg?_wi=1",          imageAlt: "stylish barber haircut background premium"},
         {
           name: "Ravi K.",          handle: "New Client",          testimonial: "Finally found a barber who understands modern styles.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/poodle-posing-makeup-studio_23-2151987173.jpg",          imageAlt: "stylish barber haircut background premium"},
+          imageSrc: "http://img.b2bpic.net/free-photo/poodle-posing-makeup-studio_23-2151987173.jpg?_wi=1",          imageAlt: "stylish barber haircut background premium"},
         {
           name: "Anil P.",          handle: "Regular",          testimonial: "Quick, clean, and absolutely professional.",          rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-optical-fiber-detail_23-2149182536.jpg",          imageAlt: "stylish barber haircut background premium"},
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-optical-fiber-detail_23-2149182536.jpg?_wi=1",          imageAlt: "stylish barber haircut background premium"},
       ]}
       buttons={[
         {
@@ -71,7 +71,7 @@ export default function LandingPage() {
         {
           text: "Call Now",          href: "tel:07205855722"},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/handsome-young-man-white-suit-with-embroidery-sits-windowsill-before-bright-window_8353-8276.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/handsome-young-man-white-suit-with-embroidery-sits-windowsill-before-bright-window_8353-8276.jpg?_wi=2"
       avatars={[
         {
           src: "http://img.b2bpic.net/free-photo/portrait-bearded-hipster-male-with-stylish-haircut-sits-chair-hairdresser-s-salon_613910-13412.jpg",          alt: "Portrait of a bearded hipster male"},
@@ -102,7 +102,7 @@ export default function LandingPage() {
         {
           title: "Modern Atmosphere",          description: "Relax in our comfortable, stylish space."},
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/male-hairdresser-posing-salon_23-2150462487.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/male-hairdresser-posing-salon_23-2150462487.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
@@ -116,11 +116,11 @@ export default function LandingPage() {
         {
           id: "1",          title: "Haircut",          author: "Starting from ₹150",          description: "Classic and trendy cuts for every style.",          tags: [
             "Premium"],
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-coffee-shop-table-inside-barista-bar-generated-by-ai_188544-29280.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/luxury-coffee-shop-table-inside-barista-bar-generated-by-ai_188544-29280.jpg?_wi=2"},
         {
           id: "2",          title: "Beard Styling",          author: "Starting from ₹100",          description: "Expert trimming and grooming.",          tags: [
             "Style"],
-          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-optical-fiber-detail_23-2149182536.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/beautiful-optical-fiber-detail_23-2149182536.jpg?_wi=2"},
         {
           id: "3",          title: "Hair Line Design",          author: "Starting from ₹150",          description: "Precise cuts and artistic lines.",          tags: [
             "Artistic"],
@@ -128,7 +128,7 @@ export default function LandingPage() {
         {
           id: "4",          title: "Kids Haircut",          author: "Starting from ₹100",          description: "Friendly and quick cuts for kids.",          tags: [
             "Kids"],
-          imageSrc: "http://img.b2bpic.net/free-photo/poodle-posing-makeup-studio_23-2151987173.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/poodle-posing-makeup-studio_23-2151987173.jpg?_wi=2"},
         {
           id: "5",          title: "Styling & Grooming",          author: "Starting from ₹200",          description: "Complete look transformation.",          tags: [
             "Luxury"],
